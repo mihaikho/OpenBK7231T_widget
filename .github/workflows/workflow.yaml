@@ -66,6 +66,8 @@ jobs:
             variant: default
           - platform: OpenBK7231N
             variant: default
+          - platform: OpenBK7231N_ALT
+            variant: default
           - platform: OpenBL602
             variant: default
     steps:
